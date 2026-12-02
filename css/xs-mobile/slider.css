@@ -1,0 +1,14 @@
+.slider {
+    width: 100%;
+    box-shadow: 5px 5px 25px black;
+    background-color: black;
+    .swiper-slide {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .swiper-slide img {
+        width: 95%;
+    }
+
+}

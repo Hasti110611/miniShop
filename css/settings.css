@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: iranyekan;
+    src: url(../fonts/BYekan-Bold.eot);
+    src: url(../fonts/BYekan-Bold.ttf);
+    src: url(../fonts/BYekan-Bold.woff);
+    src: url(../fonts/BYekan-Bold.woff2);
+}

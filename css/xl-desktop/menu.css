@@ -1,0 +1,42 @@
+.header {
+    display: none;
+}
+
+.menu {
+    width: 100%;
+    height: 60px;
+    position: unset;
+    left: unset;
+    top: unset;
+    border-radius: unset;
+    transition: unset;
+
+    .closeBtn {
+        display: none;
+    }
+
+    nav {
+        ul {
+            flex-flow: row nowrap;
+            justify-content: center;
+            gap: 20px;
+
+            li {
+                width: fit-content;
+                transition: unset;
+                &:hover {
+                    background-color: unset;
+                    width: unset;
+                    a {
+                        color: gold;
+                    }
+                }
+                a {
+                    transition: 500ms;
+                    
+                }
+            }
+        }
+    }
+}
+
